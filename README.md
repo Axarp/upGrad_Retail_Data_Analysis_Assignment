@@ -2,6 +2,9 @@
 
 ## Project Overview
 
+![Uploading image.png…]()
+
+
 This project focuses on building a **real-time retail order processing and analytics pipeline** using Apache Kafka, PySpark Structured Streaming, and Hadoop Distributed File System (HDFS).
 
 The system processes retail order and return transactions, transforms incoming JSON data, calculates important business KPIs, and stores aggregated results in HDFS for further analysis and reporting.
