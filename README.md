@@ -150,7 +150,4 @@ Through this project, we gained practical exposure to:
 
 - **Akshar Patel**
 
-
-*Academic Group Project – UpGrad*
-
 *Focus: Real-Time Retail Data Processing and KPI Analytics*
